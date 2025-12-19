@@ -1,0 +1,13 @@
+# 忽略模型文件夹
+models/
+model_cache/
+
+# 忽略密钥
+.streamlit/secrets.toml
+
+# 忽略缓存
+__pycache__/
+*.pyc
+
+#忽略虚拟环境
+ai_env/
